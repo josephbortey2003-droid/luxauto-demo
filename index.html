@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Luxury Auto Detailing Services | Car Detailing &amp; Home Service · Accra</title>
+<meta name="description" content="Luxury Auto Detailing Services, Accra. Paint polishing, ceramic coating, engine steam cleaning, headlight restoration and interior detailing, at your home or office. 5.0 on Google. Book on WhatsApp 024 437 3510.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Michroma&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<style>
+/* Luxury Auto (Nov 28 2026). See brief.md. Dark showroom + their purple; the 50/50 bonnet photo is the hero. */
+:root { --bg: #0b0a0f; --bg2: #14121b; --card: #1b1824; --line: rgba(255,255,255,.1); --purple: #7b3fe4; --purple-l: #b794ff; --white: #f4f2f8; --mute: #a29db3;
+  --head: "Syne", sans-serif; --tag: "Michroma", sans-serif; --sans: "Hanken Grotesk", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--white); font: 400 17px/1.65 var(--sans); overflow-x: clip; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+.wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+.tag { font: 400 11.5px var(--tag); letter-spacing: .2em; text-transform: uppercase; color: var(--purple-l); }
+h2 { font: 800 clamp(32px, 4.4vw, 56px)/1.02 var(--head); letter-spacing: -.02em; margin: 14px 0 16px; }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 24px; border-radius: 10px; text-decoration: none; cursor: pointer; border: 0;
+  font: 600 16px var(--sans); background: var(--purple); color: #fff; position: relative; overflow: hidden; transition: background .2s; }
+.btn::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-20deg); transition: left .6s; }
+.btn:hover::after { left: 130%; }
+.btn:hover { background: #6a31cf; }
+.btn.ghost { background: rgba(255,255,255,.06); box-shadow: inset 0 0 0 1px rgba(255,255,255,.3); }
+
+/* header */
+.top { position: absolute; top: 0; left: 0; right: 0; z-index: 5; background: linear-gradient(180deg, rgba(11,10,15,.9), rgba(11,10,15,0)); }
+.top .wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+.mark { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.mark i { width: 38px; height: 38px; border-radius: 50%; background: var(--purple); display: grid; place-items: center; }
+.mark i svg { width: 24px; fill: none; stroke: #fff; stroke-width: 1.6; }
+.mark b { font: 400 15px var(--tag); letter-spacing: .14em; } .mark small { display: block; font: 400 8.5px var(--tag); letter-spacing: .22em; color: var(--mute); }
+.top nav { display: flex; gap: 26px; align-items: center; font-size: 15px; } .top nav a { text-decoration: none; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.9); } .top nav a.btn { color: #fff; padding: 10px 18px; }
+
+/* hero: the bonnet */
+.hero { position: relative; min-height: min(92vh, 860px); display: flex; align-items: flex-end; background: #000; }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+.hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,10,15,.92) 0, rgba(11,10,15,.55) 12%, transparent 26%, transparent 45%, rgba(11,10,15,.92) 82%, var(--bg)); }
+.split { position: absolute; top: 24%; left: var(--tape, 54%); transform: translateX(-50%); display: flex; gap: 120px; z-index: 1; pointer-events: none; }
+.split span { font: 400 11px var(--tag); letter-spacing: .24em; background: rgba(11,10,15,.7); backdrop-filter: blur(6px); padding: 8px 12px; border-radius: 6px; border: 1px solid var(--line); }
+.split span:last-child { border-color: var(--purple-l); color: var(--purple-l); }
+.hero .wrap { position: relative; z-index: 1; padding: 0 0 64px; }
+.hero h1 { font: 800 clamp(42px, 6.6vw, 92px)/.98 var(--head); letter-spacing: -.03em; margin: 14px 0 16px; max-width: 12em; }
+.hero h1 em { font-style: normal; color: var(--purple-l); }
+.hero p { font-size: 19px; color: #d9d4e6; max-width: 34em; margin: 0 0 26px; }
+.btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.proof { display: flex; gap: 26px; flex-wrap: wrap; margin-top: 30px; font-size: 14.5px; color: var(--mute); }
+.proof b { color: #fff; font-weight: 600; }
+
+/* we come to you */
+.home { padding: 96px 0; }
+.home .grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; }
+.home figure { margin: 0; position: relative; }
+.home figure img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 18px; }
+.home figure figcaption { position: absolute; left: 18px; bottom: 18px; font: 400 10.5px var(--tag); letter-spacing: .18em; background: rgba(11,10,15,.75); padding: 8px 12px; border-radius: 6px; }
+.route { list-style: none; padding: 0; margin: 26px 0 30px; position: relative; }
+.route::before { content: ""; position: absolute; left: 15px; top: 10px; bottom: 10px; width: 2px; background: repeating-linear-gradient(180deg, var(--purple) 0 8px, transparent 8px 16px); }
+.route li { position: relative; padding: 0 0 22px 52px; }
+.route li b { display: block; font: 700 19px var(--head); }
+.route li span { color: var(--mute); font-size: 15.5px; }
+.route li::before { content: attr(data-n); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--bg); border: 2px solid var(--purple); display: grid; place-items: center; font: 400 11px var(--tag); color: var(--purple-l); }
+
+/* services */
+.services { padding: 96px 0; background: var(--bg2); background-image: linear-gradient(120deg, transparent 0 60%, rgba(123,63,228,.08) 60% 61%, transparent 61% 70%, rgba(255,255,255,.025) 70% 76%, transparent 76%); }
+.sgrid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 18px; margin-top: 30px; }
+.big { position: relative; border-radius: 18px; overflow: hidden; min-height: 560px; }
+.big img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.big::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(11,10,15,.9)); }
+.big div { position: absolute; z-index: 1; left: 26px; right: 26px; bottom: 24px; }
+.big h3 { font: 800 30px var(--head); margin: 8px 0 6px; } .big p { margin: 0; color: #d9d4e6; }
+.list { display: grid; gap: 12px; }
+.svc { display: grid; grid-template-columns: 54px 1fr; gap: 16px; align-items: start; padding: 20px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); transition: border-color .2s; }
+.svc:hover { border-color: var(--purple); }
+.svc i { width: 54px; height: 54px; border-radius: 12px; background: rgba(123,63,228,.16); display: grid; place-items: center; }
+.svc i svg { width: 28px; fill: none; stroke: var(--purple-l); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.svc h3 { font: 700 19px var(--head); margin: 2px 0 2px; } .svc p { margin: 0; font-size: 15px; color: var(--mute); }
+
+/* garage wall */
+.wall { padding: 96px 0; }
+.bento { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 280px 280px; gap: 14px; margin-top: 30px; }
+.bento figure { margin: 0; position: relative; overflow: hidden; border-radius: 14px; background: var(--card); }
+.bento figure:first-child { grid-row: span 2; }
+.bento img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.bento figure:hover img { transform: scale(1.04); }
+.bento figcaption { position: absolute; left: 14px; bottom: 14px; font: 400 10px var(--tag); letter-spacing: .18em; background: rgba(11,10,15,.75); padding: 7px 10px; border-radius: 6px; }
+
+/* reviews */
+.rev { padding: 96px 0; background: radial-gradient(ellipse at 20% 0%, rgba(123,63,228,.22), transparent 55%), var(--bg2); }
+.qgrid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 18px; margin-top: 30px; }
+.q { border-radius: 16px; padding: 26px; background: rgba(255,255,255,.04); border: 1px solid var(--line); backdrop-filter: blur(4px); }
+.q.big1 { grid-row: span 2; font: 700 clamp(22px, 2.4vw, 30px)/1.3 var(--head); display: flex; flex-direction: column; justify-content: space-between; }
+.q.big1::before { content: "★★★★★"; display: block; color: var(--purple-l); letter-spacing: .2em; font-size: 16px; margin-bottom: 18px; }
+.q small { display: block; margin-top: 14px; font: 400 10px var(--tag); letter-spacing: .18em; color: var(--mute); }
+
+/* booking */
+.book { padding: 96px 0; }
+.book .grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 54px; align-items: start; }
+.info { display: grid; gap: 10px; margin-top: 22px; }
+.info a, .info span { display: flex; gap: 14px; align-items: center; padding: 15px 16px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); text-decoration: none; }
+.info i { font: 400 10px var(--tag); color: var(--purple-l); width: 96px; flex: none; letter-spacing: .14em; font-style: normal; }
+form { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 28px; display: grid; gap: 14px; }
+form h3 { font: 800 24px var(--head); margin: 0; }
+form label { display: grid; gap: 6px; font-size: 13.5px; color: var(--mute); }
+form input, form select { font: 400 16px var(--sans); color: var(--white); background: #0f0d15; border: 1px solid rgba(255,255,255,.16); border-radius: 10px; padding: 12px 13px; width: 100%; }
+form input:focus, form select:focus { outline: 2px solid var(--purple); outline-offset: 0; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.opts label { display: inline-flex; flex-direction: row; align-items: center; gap: 8px; padding: 9px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,.16); color: var(--white); font-size: 14.5px; cursor: pointer; }
+.opts input { width: auto; accent-color: var(--purple); }
+.note { font-size: 13.5px; color: var(--mute); margin: 0; }
+.foot { border-top: 1px solid var(--line); padding: 28px 0; font-size: 14px; color: var(--mute); }
+.foot .wrap { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+
+@media (max-width: 900px) {
+  .top nav a:not(.btn) { display: none; }
+  .home .grid, .sgrid, .book .grid, .qgrid { grid-template-columns: 1fr; gap: 30px; }
+  .big { min-height: 420px; } .q.big1 { grid-row: auto; }
+  .bento { grid-template-columns: 1fr 1fr; grid-template-rows: 300px 200px 200px; } .bento figure:first-child { grid-column: 1 / -1; grid-row: auto; }
+  .split { gap: 70px; top: 20%; }
+}
+@media (max-width: 520px) {
+  .hero { min-height: 88vh; } .hero > img { object-position: 54% 40%; }
+  .hero .wrap { text-align: center; } .hero p { margin-inline: auto; } .btns, .proof { justify-content: center; } .hero .btn { width: 100%; justify-content: center; }
+  .mark small { display: none; } .two { grid-template-columns: 1fr; }
+  .split { gap: 46px; top: 108px; } .split span { font-size: 9px; padding: 6px 8px; }
+  .hero { min-height: 0; background: var(--bg); } .hero > img { height: 430px; bottom: auto; } .hero .wrap { padding: 400px 0 48px; }
+  .hero::before { height: 430px; bottom: auto; background: linear-gradient(180deg, rgba(11,10,15,.9) 0, transparent 18%, transparent 70%, var(--bg) 100%); }
+  .hero h1 { font-size: 44px; } .hero p { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) { .btn::after, .bento img { transition: none; } }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="mark" href="#top"><i><svg viewBox="0 0 24 24"><path d="M3 15l2-5c.4-1 1.2-1.6 2.3-1.6h9.4c1.1 0 1.9.6 2.3 1.6l2 5v3H3z"/><circle cx="7.5" cy="16.5" r="1.4"/><circle cx="16.5" cy="16.5" r="1.4"/></svg></i><span><b>LUXURY AUTO</b><small>DETAILING SERVICES</small></span></a>
+  <nav><a href="#home">Home service</a><a href="#services">Services</a><a href="#work">Our work</a><a class="btn" href="#book">Book</a></nav>
+</div></header>
+
+<section class="hero" id="top">
+  <img src="img/hero.jpg" alt="A black Mercedes bonnet taped down the middle: the left half dull, the right half polished to a mirror shine">
+  <div class="split" aria-hidden="true"><span>BEFORE</span><span>AFTER</span></div>
+  <div class="wrap">
+    <div class="tag">Car detailing · Accra</div>
+    <h1>One bonnet. <em>Two</em> stories.</h1>
+    <p>Paint polishing, ceramic coating, engine steam cleaning, headlights and interiors. We come to your home or office.</p>
+    <div class="btns"><a class="btn" href="#book">Book a detail</a><a class="btn ghost" href="tel:+233244373510">Call 024 437 3510</a></div>
+    <div class="proof"><span><b>5.0 ★</b> on Google</span><span><b>Home service</b> across Accra</span><span><b>Ferrari, Lamborghini, Range Rover</b> in our care</span></div>
+  </div>
+</section>
+
+<section class="home" id="home"><div class="wrap grid">
+  <figure><img src="img/home_range.jpg" alt="Two black Range Rovers being detailed in a client's compound" loading="lazy"><figcaption>ON SITE · CLIENT'S HOME</figcaption></figure>
+  <div>
+    <div class="tag">Home service</div>
+    <h2>Your car stays parked. We come to it.</h2>
+    <p style="color:var(--mute);margin:0">No driving across town, no waiting at a washing bay. Our team brings the equipment to your house or office.</p>
+    <ol class="route">
+      <li data-n="01"><b>Send photos</b><span>WhatsApp us a few pictures of the car and what you want done.</span></li>
+      <li data-n="02"><b>Agree the price</b><span>We quote before we start, so there are no surprises.</span></li>
+      <li data-n="03"><b>We detail on site</b><span>At your home or office, on the day that suits you.</span></li>
+    </ol>
+    <a class="btn" href="#book">Book home service</a>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="tag">What we do</div>
+  <h2>Detailing, done properly</h2>
+  <div class="sgrid">
+    <div class="big"><img src="img/ferrari_polish.jpg" alt="Polishing the bonnet of a black Ferrari" loading="lazy"><div><div class="tag">Signature</div><h3>Paint polishing &amp; correction</h3><p>Swirls and dull paint taken back to a deep, wet-looking shine.</p></div></div>
+    <div class="list">
+      <div class="svc"><i><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4-3 7.5-7 9-4-1.5-7-5-7-9V7z"/><path d="M9 12l2 2 4-4"/></svg></i><div><h3>Ceramic coating</h3><p>A hard, glossy layer that protects the paint and makes washing easier.</p></div></div>
+      <div class="svc"><i><svg viewBox="0 0 24 24"><path d="M4 14h4l2-4h4l2 4h4v5H4z"/><path d="M8 6c0 1 1 1 1 2M12 5c0 1 1 1 1 2M16 6c0 1 1 1 1 2"/></svg></i><div><h3>Engine steam cleaning</h3><p>Oil and grime lifted off the engine bay.</p></div></div>
+      <div class="svc"><i><svg viewBox="0 0 24 24"><path d="M10 7c-3.5 0-6 2.2-6 5s2.5 5 6 5h1V7z"/><path d="M15 8l5-2M15 12h6M15 16l5 2"/></svg></i><div><h3>Headlight restoration</h3><p>Yellow, cloudy lights made clear again.</p></div></div>
+      <div class="svc"><i><svg viewBox="0 0 24 24"><path d="M7 20v-6l-1-8c0-1 1-2 2-2h3c1 0 2 1 2 2l-1 8"/><path d="M7 14h9l2 6"/></svg></i><div><h3>Interior detailing</h3><p>Seats, carpets and trim cleaned and polished.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="wall" id="work"><div class="wrap">
+  <div class="tag">Our work</div>
+  <h2>Cars we've looked after</h2>
+  <div class="bento">
+    <figure><img src="img/lambo.jpg" alt="Cleaning the door of a Lamborghini with the scissor door raised" loading="lazy"><figcaption>LAMBORGHINI</figcaption></figure>
+    <figure><img src="img/ferrari_wheel.jpg" alt="Gleaming black Ferrari wheel with red brake calipers" loading="lazy"><figcaption>FERRARI</figcaption></figure>
+    <figure><img src="img/porsche.jpg" alt="Silver Porsche Panamera after detailing" loading="lazy"><figcaption>PORSCHE</figcaption></figure>
+    <figure><img src="img/amg.jpg" alt="Black Mercedes-AMG GT, freshly detailed" loading="lazy"><figcaption>MERCEDES-AMG</figcaption></figure>
+    <figure><img src="img/rangesport.jpg" alt="Dark green Range Rover Velar after detailing" loading="lazy"><figcaption>RANGE ROVER</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="rev"><div class="wrap">
+  <div class="tag">5.0 on Google</div>
+  <h2>What owners say</h2>
+  <div class="qgrid">
+    <div class="q big1">"Excellent detailing work done by Jackson and his team on my Mercedes. One stop shop for all your auto detailing concerns"<small>GOOGLE REVIEW</small></div>
+    <div class="q">"All round excellent service. Customer service and  handwork on point. Rare to find such combo in Ghana! 💯"<small>GOOGLE REVIEW</small></div>
+    <div class="q">"Service really good. Expectations met. Interior well cleaned and polished."<small>GOOGLE REVIEW</small></div>
+  </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap grid">
+  <div>
+    <div class="tag">Book</div>
+    <h2>Tell us about your car</h2>
+    <p style="color:var(--mute);margin:0">Fill this in and WhatsApp opens with your booking ready. Send a few photos of the car in the chat and we'll quote you.</p>
+    <div class="info">
+      <a href="https://wa.me/233244373510" target="_blank" rel="noopener"><i>WHATSAPP</i>024 437 3510</a>
+      <a href="tel:+233244373510"><i>CALL</i>024 437 3510</a>
+      <a href="https://www.tiktok.com/@luxuryautogh" target="_blank" rel="noopener"><i>TIKTOK</i>@luxuryautogh</a>
+      <span><i>BASE</i>Agostinho Neto Close, Accra</span>
+    </div>
+  </div>
+  <form id="f">
+    <h3>Booking request</h3>
+    <div class="two"><label>Car (make &amp; model)<input id="car" placeholder="e.g. Mercedes C300"></label><label>Your name<input id="n" placeholder="Your name"></label></div>
+    <label>Services</label>
+    <div class="opts">
+      <label><input type="checkbox" value="Full detailing" checked>Full detailing</label><label><input type="checkbox" value="Paint polishing">Polishing</label>
+      <label><input type="checkbox" value="Ceramic coating">Ceramic coating</label><label><input type="checkbox" value="Engine steam cleaning">Engine</label>
+      <label><input type="checkbox" value="Headlight restoration">Headlights</label><label><input type="checkbox" value="Interior detailing">Interior</label>
+    </div>
+    <div class="two"><label>Where?<select id="w"><option>Come to my home / office</option><option>I'll bring the car</option></select></label><label>Preferred date<input type="date" id="d"></label></div>
+    <label>Area<input id="a" placeholder="e.g. East Legon, Airport, Cantonments"></label>
+    <button class="btn" type="submit">Send on WhatsApp</button>
+    <p class="note">We'll reply with a price before any work starts.</p>
+  </form>
+</div></section>
+<footer class="foot"><div class="wrap"><span>© Luxury Auto Detailing Services · Accra</span><span>024 437 3510 · @luxuryautogh</span></div></footer>
+
+<script>
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const s = [...document.querySelectorAll('.opts input:checked')].map(i => i.value).join(', ') || 'Detailing';
+  const d = v('d') ? new Date(v('d') + 'T00:00').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }) : 'flexible';
+  const t = `Hello Luxury Auto! I'd like to book.\nCar: ${v('car') || '—'}\nServices: ${s}\n${v('w')}\nArea: ${v('a') || '—'}\nDate: ${d}\nName: ${v('n') || '—'}\nI'll send photos of the car for a quote.`;
+  window.open('https://wa.me/233244373510?text=' + encodeURIComponent(t), '_blank');
+});
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/luxauto-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
