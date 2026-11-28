@@ -115,6 +115,28 @@ form input:focus, form select:focus { outline: 2px solid var(--purple); outline-
 .foot { border-top: 1px solid var(--line); padding: 28px 0; font-size: 14px; color: var(--mute); }
 .foot .wrap { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
 
+
+/* ===== textures (rule: no plain backgrounds; automotive) ===== */
+.home, .wall, .book { position: relative; overflow: hidden; }
+.home > .wrap, .wall > .wrap, .book > .wrap { position: relative; z-index: 1; }
+/* carbon-fibre weave */
+.home, .book { background-color: var(--bg);
+  background-image: linear-gradient(27deg, #0e0d13 5px, transparent 5px), linear-gradient(207deg, #0e0d13 5px, transparent 5px), linear-gradient(27deg, #121019 5px, transparent 5px), linear-gradient(207deg, #121019 5px, transparent 5px), linear-gradient(90deg, #0d0c12 10px, transparent 10px), linear-gradient(#100e16 25%, #0c0b11 25%, #0c0b11 50%, transparent 50%, transparent 75%, #131119 75%, #131119);
+  background-size: 20px 20px; background-position: 0 5px, 10px 0, 0 10px, 10px 5px, 0 0, 0 0; }
+.home::before, .book::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 15% 20%, transparent 0, rgba(11,10,15,.55) 60%, var(--bg) 100%); pointer-events: none; }
+/* polishing-pad rings */
+.home::after { content: ""; position: absolute; width: 640px; aspect-ratio: 1; right: -260px; top: -200px; border-radius: 50%; pointer-events: none;
+  background: repeating-radial-gradient(circle, transparent 0 18px, rgba(183,148,255,.07) 19px 20px); -webkit-mask: radial-gradient(circle, #000 30%, transparent 70%); mask: radial-gradient(circle, #000 30%, transparent 70%); animation: pad 40s linear infinite; }
+.book::after { content: ""; position: absolute; width: 560px; aspect-ratio: 1; left: -240px; bottom: -240px; border-radius: 50%; pointer-events: none;
+  background: repeating-radial-gradient(circle, transparent 0 16px, rgba(183,148,255,.08) 17px 18px); -webkit-mask: radial-gradient(circle, #000 30%, transparent 70%); mask: radial-gradient(circle, #000 30%, transparent 70%); }
+@keyframes pad { to { transform: rotate(360deg); } }
+/* paint reflections sweeping over the work wall */
+.wall { background: linear-gradient(180deg, var(--bg), #0f0d16); }
+.wall::before { content: ""; position: absolute; inset: -20% -10%; pointer-events: none;
+  background: linear-gradient(105deg, transparent 0 30%, rgba(255,255,255,.045) 32%, transparent 36% 52%, rgba(183,148,255,.07) 54%, transparent 57% 78%, rgba(255,255,255,.035) 80%, transparent 83%);
+  animation: sheen 14s ease-in-out infinite alternate; }
+@keyframes sheen { from { transform: translateX(-6%); } to { transform: translateX(6%); } }
+@media (prefers-reduced-motion: reduce) { .home::after, .wall::before { animation: none; } }
 @media (max-width: 900px) {
   .top nav a:not(.btn) { display: none; }
   .home .grid, .sgrid, .book .grid, .qgrid { grid-template-columns: 1fr; gap: 30px; }
